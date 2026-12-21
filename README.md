@@ -4,7 +4,7 @@ Engineering student interested in embedded systems, robotics, automation and sof
 
 ## Open-source contribution
 
-**Notification Badges for [AppGroup](https://github.com/iandiv/AppGroup)**, a Windows taskbar app-group launcher with 800+ stars. When an app inside a pinned group has notifications, the group's taskbar button now shows a red count. The maintainer adopted it as an official extension that lists me as author, and I'm co-author of the commit that added it.
+**Notification Badges for [AppGroup](https://github.com/iandiv/AppGroup)**, a Windows taskbar app-group launcher with 800+ stars. When an app inside a pinned group has notifications, the group's taskbar button now shows a red count. The maintainer adopted it as an official extension that lists me as author, and I'm co-author of the commit that added it. <!--agx-release-->It will ship as a downloadable extension in an upcoming AppGroup release.<!--/agx-release-->
 [Issue](https://github.com/iandiv/AppGroup/issues/124) - [Pull request](https://github.com/iandiv/AppGroup/pull/125) - [Extension](https://github.com/iandiv/AppGroup/tree/master/NotificationBadges.Extension) - [My fork](https://github.com/shawnm07/AppGroup)
 
 ## Projects
