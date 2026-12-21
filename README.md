@@ -1,15 +1,17 @@
-# Hi, I'm Shawn
+# Shawn Marsee
 
-Engineering student interested in embedded systems, robotics, automation and software development. I work with electronics, CAD, Java, Python and C++. Most of what's here started as a fix for something that annoyed me on my own computer.
+I study Computer Systems Engineering with a concentration in cybersecurity at Arizona State University, and the liberal arts at Christendom College. My main interest is embedded systems, where hardware and software have to work together.
 
-## Open-source contribution
+## Open source
 
-**Notification Badges for [AppGroup](https://github.com/iandiv/AppGroup)**, a Windows taskbar app-group launcher with 800+ stars. When an app inside a pinned group has notifications, the group's taskbar button now shows a red count. The maintainer adopted it as an official extension that lists me as author, and I'm co-author of the commit that added it. <!--agx-release-->It will ship as a downloadable extension in an upcoming AppGroup release.<!--/agx-release-->
-[Issue](https://github.com/iandiv/AppGroup/issues/124) - [Pull request](https://github.com/iandiv/AppGroup/pull/125) - [Extension](https://github.com/iandiv/AppGroup/tree/master/NotificationBadges.Extension) - [My fork](https://github.com/shawnm07/AppGroup)
+I designed and built notification badges for [AppGroup](https://github.com/iandiv/AppGroup), an open-source Windows taskbar organizer. When an app inside a pinned group has unread notifications, the group's taskbar icon shows a count. The developer adopted the feature as an official extension and credited me as its author ([pull request](https://github.com/iandiv/AppGroup/pull/125)). <!--agx-release-->It will be available in an upcoming AppGroup release.<!--/agx-release-->
 
 ## Projects
 
-- **[TaskbarDrawer](https://github.com/shawnm07/TaskbarDrawer)**: a second row of apps above the Windows 11 taskbar. Hover the taskbar and it slides up with everything else, including AppGroup groups and their notification counts.
-- **[Hey Claude](https://github.com/shawnm07/Hey-Claude)**: a local "Hey Claude" wake word for Windows. Speech recognition and the voice run on the laptop; commands go to Claude Code, which can open apps, run PowerShell and answer out loud.
-- **[ASU Class Openings Alert Bot](https://github.com/shawnm07/asu-class-openings-alert-bot)**: watches ASU class sections and sends a Telegram alert the moment a seat opens. Python, Playwright headless Chromium, Windows Task Scheduler.
-- **[Cosmos](https://github.com/shawnm07/Cosmos)**: a compact tracked desk robot companion with an animated face, a front scoop and a dump bed. Currently working on the eyes and the emotion engine.
+- [TaskbarDrawer](https://github.com/shawnm07/TaskbarDrawer) adds a second row of apps above the Windows 11 taskbar, shown when you hover over it. Built in C#.
+- [Hey Claude](https://github.com/shawnm07/Hey-Claude) is a wake-word voice assistant for Windows. Speech recognition runs locally, and requests go to Claude, which can open apps, check a calendar, and run tasks. Built in Python.
+- [CMB_Decode](https://github.com/shawnm07/CMB_Decode) is the robot code from my FTC team's 2025-26 season, where I was software lead. Built in Java.
+- [Cosmos](https://github.com/shawnm07/Cosmos) is a small tracked desk robot with an animated face, a front scoop, and a dump bed. Early development.
+- [ASU Class Openings Alert Bot](https://github.com/shawnm07/asu-class-openings-alert-bot) watches ASU class sections and sends a Telegram message when a seat opens. Built in Python.
+
+[LinkedIn](https://www.linkedin.com/in/shawn-marsee/)
