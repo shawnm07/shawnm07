@@ -4,7 +4,7 @@ I study Computer Systems Engineering with a concentration in cybersecurity at Ar
 
 ## Open source
 
-I designed and built notification badges for [AppGroup](https://github.com/iandiv/AppGroup), an open-source Windows taskbar organizer. When an app inside a pinned group has unread notifications, the group's taskbar icon shows a count. The developer adopted the feature as an official extension and credited me as its author ([pull request](https://github.com/iandiv/AppGroup/pull/125)). <!--agx-release-->It will be available in an upcoming AppGroup release.<!--/agx-release-->
+I designed and built notification badges for [AppGroup](https://github.com/iandiv/AppGroup), an open-source Windows taskbar organizer. When an app inside a pinned group has unread notifications, the group's taskbar icon shows a count. The developer adopted the feature as an official extension and credited me as its author ([pull request](https://github.com/iandiv/AppGroup/pull/125)). It shipped on 2026-12-28 as [Notification Badges v1.0.0](https://github.com/iandiv/AppGroup/releases/tag/agx-NotificationBadges-v1.0.0).
 
 ## Projects
 
